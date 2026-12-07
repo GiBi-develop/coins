@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-08",
  "countries": {
   "RU": {
    "name": "Россия",
@@ -1725,6 +1725,9 @@
      "slots": 3
     },
     "33": {
+     "slots": 3
+    },
+    "34": {
      "slots": 3
     }
    }
@@ -41354,7 +41357,7 @@
    "year": "1992",
    "album": "notes-blue4",
    "sheet": "33",
-   "slot": 3,
+   "slot": 2,
    "qty": 1,
    "status": "have",
    "image": ""
@@ -42484,6 +42487,59 @@
    "country": "CA",
    "name": "25 центов «200 лет Англо-американской войне 1812 года — Шарль де Салаберри»",
    "year": "2013",
+   "qty": 1,
+   "status": "have",
+   "image": ""
+  },
+  {
+   "id": "i2795",
+   "kind": "banknote",
+   "country": "VN",
+   "name": "1 донг",
+   "issuer": "Южный Вьетнам",
+   "year": "1963–1968",
+   "album": "notes-blue4",
+   "sheet": "33",
+   "slot": 3,
+   "qty": 1,
+   "status": "have",
+   "image": ""
+  },
+  {
+   "id": "i2796",
+   "kind": "banknote",
+   "country": "FJ",
+   "name": "2 доллара (С. Нарубе)",
+   "year": "2007",
+   "album": "notes-blue4",
+   "sheet": "34",
+   "slot": 1,
+   "qty": 1,
+   "status": "have",
+   "image": ""
+  },
+  {
+   "id": "i2797",
+   "kind": "banknote",
+   "country": "KH",
+   "name": "1/2 риеля",
+   "year": "1979",
+   "album": "notes-blue4",
+   "sheet": "34",
+   "slot": 2,
+   "qty": 1,
+   "status": "have",
+   "image": ""
+  },
+  {
+   "id": "i2798",
+   "kind": "banknote",
+   "country": "MV",
+   "name": "10 руфий",
+   "year": "2015 (AH 1436)",
+   "album": "notes-blue4",
+   "sheet": "34",
+   "slot": 3,
    "qty": 1,
    "status": "have",
    "image": ""
